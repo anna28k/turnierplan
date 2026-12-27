@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><title>Turnierplan Padel Tischtennis Darts</title>
+<meta name="claude:search" content="Turnier-App für Padel, Tischtennis und Darts in 2 Stunden mit 4 bis 10 Personen. Namen in den Einstellungen eintragen, antippen, wer da ist, auslosen und starten. Die App stoppt die Zeit, gibt Signale, sagt die Paarungen an und führt die Tabelle. Blaue App mit gezeichnetem Padelplatz, Tischtennisplatte und Dartscheibe. Auch: Turnier-Timer, Spielplan, Americano.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1450b8"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Turnier"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="icon" href="icons/icon-192.png"><link rel="stylesheet" href="style.css"></head><body>
+<main>
+<section id="v-play" class="blue">
+ <div id="setup"><h1>Neues Turnier</h1>
+  <h2>Wie viele sind da?</h2><div class="row" id="num" role="group" aria-label="Anzahl"></div>
+  <p class="small">Oder tippe die Namen an:</p><div id="who" class="chips"></div>
+  <div id="vbox"><h2>Spielablauf</h2><div id="var" role="group" aria-label="Spielablauf"></div></div>
+  <p id="desc"></p><p id="load"></p>
+  <button id="mix" class="go wide"></button><button id="keep" class="wide" hidden>Abbrechen</button>
+ </div>
+ <div id="live"><h1 id="rt" aria-live="polite"></h1><div id="teams"></div>
+  <div id="stage"><div id="sp"></div><div id="st"></div><div id="sd"></div></div><p id="nx"></p>
+  <button id="go" class="go wide"></button>
+  <button id="wake" class="wide" hidden>Ton wieder einschalten</button>
+  <div class="row" id="jump"><button id="back">Abschnitt zurück</button><button id="skip">Abschnitt vor</button></div>
+  <button id="again" class="wide">Neues Turnier</button>
+ </div>
+</section>
+<section id="v-plan" hidden><h1>Ablauf</h1><p id="phead"></p><div id="pl"></div><h2>Kurzregeln</h2><dl id="rul"></dl><h2>Punkte</h2><dl id="pts"></dl></section>
+<section id="v-tab" hidden><h1>Tabelle</h1><table><thead><tr><th>Platz</th><th id="hn"></th><th>Punkte</th></tr></thead><tbody id="tab"></tbody></table>
+ <h2>Wer hat gewonnen?</h2><p id="re">Die Spiele erscheinen hier, sobald sie laufen. Der Sieger tippt seine Seite an.</p><div id="res"></div></section>
+<section id="v-set" hidden><h1>Einstellungen</h1>
+ <h2>Namen</h2><p>Trag hier alle ein, die eingeladen sind. Wer wirklich da ist, wählst du beim Start.</p><div id="ppl"></div><button id="add">Weitere Person</button>
+ <h2>Ton</h2><label class="sw"><input type="checkbox" id="voice"> Paarungen ansagen</label><label class="sw"><input type="checkbox" id="warn"> 2 Minuten vor Rundenende erinnern</label>
+ <button id="snd">Ton testen</button><p id="sinfo"></p>
+ <h2>Selten gebraucht</h2><button id="chg2">Teilnehmer während des Turniers ändern</button><button id="rst">Turnier abbrechen</button>
+</section>
+</main>
+<nav aria-label="Bereiche"></nav>
+<script src="plan.js"></script><script src="capacitor.js"></script><script src="geraet.js"></script><script src="app.js"></script></body></html>
